@@ -268,9 +268,9 @@ Created as part of the **HamiSkills Internship Program - Web Development Track**
 
 ---
 
-**Live Demo**: [Your GitHub Pages or Netlify URL here]
+**Live Demo**: https://fadimadirie.github.io/task2hamiskills (after enabling GitHub Pages)
 
-**Repository**: [Your GitHub repository link here]
+**Repository**: https://github.com/FadimaDirie/task2hamiskills
 
 ---
 
